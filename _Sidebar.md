@@ -1,10 +1,10 @@
-[[Home]]  
+**[[Home]]**  
 
-###basil.js
-- [[basil.js Funktionen]]  
+**basil.js**
+* [[basil.js Funktionen]]  
 
-###JavaScript
-- [[Loops]]  
+**JavaScript**
+* [[Loops]]  
 
-###Sonstiges
-- [[Troubleshooting]]  
+**Sonstiges**
+* [[Troubleshooting]]
