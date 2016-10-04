@@ -1,11 +1,12 @@
-**[[Home]]**  
+**[[Home]]**
 
 **basil.js**
-* [[basil.js Funktionen]]  
+* [[basil.js Funktionen]]
+* [[basil.js Wishlist]]
 
 **JavaScript**
 * [[Variablen]]
-* [[Loops]]  
+* [[Loops]]
 
-**Sonstiges**
+**Hilfe**
 * [[Troubleshooting]]
