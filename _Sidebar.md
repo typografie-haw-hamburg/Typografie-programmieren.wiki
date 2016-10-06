@@ -7,6 +7,7 @@
 **JavaScript**
 * [[Variablen]]
 * [[Loops]]
+* [[if else]]
 
 **Hilfe**
 * [[Troubleshooting]]
