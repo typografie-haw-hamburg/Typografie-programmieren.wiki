@@ -11,7 +11,7 @@ Mit <kbd>Cmd</kbd> + <kbd>D</kbd> lässt sich die nächste Fundstelle einer bere
 ![Gleichen Text auswählen](images/Sublime_MultiSelection.gif)
 
 ##Zeilen nach oben/unten verschieben
-Mit <kbd>Cmd</kbd> + <kbd>Ctrl</kbd> + <kbd>↑</kbd> bzw. <kbd>Cmd</kbd> + <kbd>Ctrl</kbd> + <kbd>↓</kbd> lassen sich ausgwählte Zeilen nach oben oder unten verschieben. Wenn keine Zeilen ausgewählt sind, wird die Zeile verschoben, in der sich der Eingabecursor momentan befindet.
+Mit <kbd>Cmd</kbd> + <kbd>Ctrl</kbd> + <kbd>↑</kbd> bzw. <kbd>Cmd</kbd> + <kbd>Ctrl</kbd> + <kbd>↓</kbd> lassen sich ausgewählte Zeilen nach oben oder unten verschieben. Wenn keine Zeilen ausgewählt sind, wird die Zeile verschoben, in der sich der Eingabecursor momentan befindet.
 
 ![Zeilen verschieben](images/Sublime_MoveLines.gif)
 
