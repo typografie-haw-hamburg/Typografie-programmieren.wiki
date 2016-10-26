@@ -4,3 +4,4 @@ Auf dieser Seite können Verbesserungsvorschläge oder Ideen für neue Funktione
 * Anordnung von Elementen ändern (in den Hintergrund schieben etc.)
 * Farben per Hex-Wert angeben
 * Bei der Verwendung von "b.canvasMode(b.MARGIN);" wird "b.bounds();" falsch berechnet und ist um den Wert der Margins verschoben.
+* Funktion, um Textrahmen an Textgröße anzupassen
