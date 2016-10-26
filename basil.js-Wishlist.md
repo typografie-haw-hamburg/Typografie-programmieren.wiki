@@ -2,3 +2,4 @@ Auf dieser Seite können Verbesserungsvorschläge oder Ideen für neue Funktione
 
 * mit basil Musterseiten zuweisen
 * Anordnung von Elementen ändern (in den Hintergrund schieben etc.)
+* Farben per Hex-Wert angeben
