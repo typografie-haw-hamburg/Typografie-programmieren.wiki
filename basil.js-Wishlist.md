@@ -5,3 +5,4 @@ Auf dieser Seite können Verbesserungsvorschläge oder Ideen für neue Funktione
 * Farben per Hex-Wert angeben
 * Bei der Verwendung von "b.canvasMode(b.MARGIN);" wird "b.bounds();" falsch berechnet und ist um den Wert der Margins verschoben.
 * Funktion, um Textrahmen an Textgröße anzupassen
+* b.contains() - Herausfinden, ob ein Wortteil in einem Text enthalten ist.
