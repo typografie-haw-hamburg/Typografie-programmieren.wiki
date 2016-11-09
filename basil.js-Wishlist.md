@@ -7,3 +7,4 @@ Auf dieser Seite können Verbesserungsvorschläge oder Ideen für neue Funktione
 * Funktion, um Textrahmen an Textgröße anzupassen
 * b.contains() - Herausfinden, ob ein Wortteil in einem Text enthalten ist.
 * b.width und b.height werden bei erstmaligem ausführen des Scripts falsch berechnet, wenn die Dokumentgröße mit `doc.documentPreferences.properties = { pageHeight: 250, pageWidth: 176};` verändert wurde. [Beispielscript](https://github.com/jensschnitzler/InDesign-Scripts/blob/master/BWidth-BHeight-Error.jsx), [Bild: 1. Ausführung](https://github.com/jensschnitzler/InDesign-Scripts/blob/master/BWidth-BHeight-Error-1.png), [Bild: 2. Ausführung](https://github.com/jensschnitzler/InDesign-Scripts/blob/master/BWidth-BHeight-Error-2.png)
+* Beispielskripts für die Befehle auf http://basiljs.ch/reference/
