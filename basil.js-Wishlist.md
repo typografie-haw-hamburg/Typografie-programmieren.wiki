@@ -9,3 +9,4 @@ Auf dieser Seite können Verbesserungsvorschläge oder Ideen für neue Funktione
 * b.width und b.height werden bei erstmaligem ausführen des Scripts falsch berechnet, wenn die Dokumentgröße mit `doc.documentPreferences.properties = { pageHeight: 250, pageWidth: 176};` verändert wurde. [Beispielscript](https://github.com/jensschnitzler/InDesign-Scripts/blob/master/BWidth-BHeight-Error.jsx), [Bild: 1. Ausführung](https://github.com/jensschnitzler/InDesign-Scripts/blob/master/BWidth-BHeight-Error-1.png), [Bild: 2. Ausführung](https://github.com/jensschnitzler/InDesign-Scripts/blob/master/BWidth-BHeight-Error-2.png)
 * Beispielskripts für die Befehle auf http://basiljs.ch/reference/
 * b.download auch für Windows kompatibel machen
+* Mehrere Parameter bei b.endswith zulassen: _b.endswith ( x, ".jpg" ) || ( x, ".png" );_
