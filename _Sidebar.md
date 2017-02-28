@@ -16,4 +16,5 @@
 * [[Links]]
 
 **Hilfe**
+* [[Debugging]]
 * [[Troubleshooting]]
