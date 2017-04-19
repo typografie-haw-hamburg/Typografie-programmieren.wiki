@@ -1,4 +1,4 @@
-#if / else
+# if / else
 Die if-Anweisung ist eine sogenannte *konditionale Anweisung* (engl. conditional statement), das heißt, der in ihr enthaltene Programmcode wird nur ausgeführt, wenn eine bestimmte Voraussetzung erfüllt ist. Das if-Statement lässt sich somit dazu nutzen den eigentlichen Programmablauf zu ändern und somit «Abzweigungen» in das Programm einzubauen.
 
 Grundstruktur des if-Statements:
