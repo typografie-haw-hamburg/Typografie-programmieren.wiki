@@ -10,7 +10,7 @@ Eine Liste mit nützlichen Links
 * [Working with data](https://www.youtube.com/watch?v=rJaXOFfwGVw&list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r) – YouTube-Playlist zum Scripten mit Daten. Es wird u.A. das Daten-Format JSON erklärt und gezeigt, wie man Daten von Online-Entwicklerschnittstellen abrufen kann (z.B. von Zeitungen oder Wetterportalen).
 * [Gestalten in Code](https://interface.fh-potsdam.de/gestalten-in-code/frameworks/) – Kurs-Website eines parallel zu unserem Kurs stattfindenden Kurs in an der FH Potsdam zum Thema basil.js, P5.js und Processing. Viele kleine Beispielscripts.
 
-###Für fortgeschrittene Nutzer
+### Für fortgeschrittene Nutzer
 
 * [ExtendScript API](http://www.indesignjs.de/extendscriptAPI/indesign10/) – API für das InDesign-Scripting ohne basil.js
 * [HilfDirSelbst.ch – InDesign Skriptwerkstatt](http://www.hilfdirselbst.ch/foren/Adobe_InDesign_Skriptwerkstatt_Forum_61.html) – Extrem kompetentes Forum zum Thema InDesign-Scripting
