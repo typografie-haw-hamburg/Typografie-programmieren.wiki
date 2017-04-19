@@ -1,6 +1,6 @@
 Ein paar Lösungen, für Probleme, die auftreten können.
 
-##ExtendScript Toolkit läuft extrem langsam
+## ExtendScript Toolkit läuft extrem langsam
 Um dieses Problem zu beheben, folgende Schritte ausführen:
 
 * Das Programm Terminal öffnen.
