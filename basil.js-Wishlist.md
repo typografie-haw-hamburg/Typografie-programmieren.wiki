@@ -12,4 +12,6 @@ Auf dieser Seite können Verbesserungsvorschläge oder Ideen für neue Funktione
 * Mehrere Parameter bei b.endswith zulassen: `b.endswith ( x, [".jpg", ".png"] );`
 * `b.layer()` -> zusätzlicher Parameter, um die z-Position einer Ebene festzulegen
 * Mit basil ein Script in einem anderen ausführen
+
+## Abgehakte Wünsche ✅
 * Rechtecke sollen auch mit abgerundeten Ecken gezeichnet werden können
